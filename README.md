@@ -1,80 +1,17 @@
-🌟 libft
+# C Utility Library
 
-A foundational C library created as part of the 1337 curriculum, designed to reimplement essential C standard functions from scratch. This project helped me dive into memory management,
-string manipulation, and character functions.
+A static C library for memory, strings, conversion and linked-list operations.
 
+## Architecture and features
 
----
+`libft/libft.h` exposes the APIs. The primary build contains common memory and string utilities; the bonus includes linked-list operations.
 
-📋 Project Overview
+## Build and use
 
-libft is a collection of custom C functions that replicate standard library functions. It aims to provide the same functionality as the standard library but with my own implementation.
-Working on this has greatly improved my understanding of low-level programming.
+Use a C compiler and Make. `demo.c` below is your own driver, not a bundled file.
 
-🔧 Features
-
-String Functions: Calculate length, copy, concatenate, and more.
-
-Memory Management: Initialize memory, copy memory blocks, etc.
-
-Character Checks: Verify if a character is a letter, digit, etc.
-
-
-🚀 How to Use
-
-1. Clone the Project:
-
-https://github.com/Hamzarami2344/libft.git
-
-
-2. Enter the Project Folder:
-
-cd libft
-
-
-3. Build the Library: Compile the library using:
-
-make
-
-This will create a file named libft.a, which is a static library you can use in your own projects.
-
-
-4. Include libft in Your Code: To use these functions in a new C project, link libft.a during compilation:
-
-gcc -o your_program your_program.c -L. -lft
-
-Then, include the header file in your C files:
-
-#include "libft.h"
-
-
-
-📂 Functions List
-
-Memory:
-
-ft_memset: Fill a block of memory.
-
-ft_memcpy: Copy memory area.
-
-
-String:
-
-ft_strlen: Get the length of a string.
-
-ft_strcpy: Copy strings.
-
-
-Character:
-
-ft_isalpha: Check if character is alphabetic.
-
-ft_isdigit: Check if character is a digit.
-
-
-
-…and more to come!
-
----
-
-Happy coding! 😄
+```bash
+make -C libft all
+make -C libft bonus
+cc -Ilibft demo.c libft/libft.a -o demo
+```
